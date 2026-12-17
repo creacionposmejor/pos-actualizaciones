@@ -1,0 +1,23 @@
+{
+  "version": "1.27.4",
+  "fecha": "2026-12-17T22:35:40.845Z",
+  "notas": "Compras: desglose de impuestos (total sin impuestos, IVA por tarifa 5% y 19%, IBUA, ICUI y demás uno por uno, y total de impuestos).",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.27.4.exe",
+    "bytes": 163483557,
+    "sha256": "704ad913f625a0d0f0fb68a4348eb75fb6b00d41f7b987e389b131c553609050",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.4/POS-a-medida-Setup-1.27.4.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.4/POS-a-medida-Setup-1.27.4.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.4/POS-a-medida-Setup-1.27.4.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.4/POS-a-medida-Setup-1.27.4.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.27.4.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.4/POS-a-medida-1.27.4.apk",
+    "bytes": 2296145,
+    "sha256": "75e1e39ae3e7d52ee47bd34487de73136d2b67d6cff8608111b71b787550342c",
+    "versionCode": 215
+  }
+}
