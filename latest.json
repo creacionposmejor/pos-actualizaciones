@@ -1,0 +1,23 @@
+{
+  "version": "1.27.3",
+  "fecha": "2026-12-17T21:34:22.687Z",
+  "notas": "Compras: botón 'Crear producto' para crear un producto que no existe sin salir de la compra; queda agregado a la compra al guardarlo.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.27.3.exe",
+    "bytes": 163545857,
+    "sha256": "fcb24ae7661849c5640ff9f6b6fd157a8413adccd2896bf0a95a3e9594b3e491",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.3/POS-a-medida-Setup-1.27.3.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.3/POS-a-medida-Setup-1.27.3.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.3/POS-a-medida-Setup-1.27.3.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.3/POS-a-medida-Setup-1.27.3.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.27.3.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.3/POS-a-medida-1.27.3.apk",
+    "bytes": 2295993,
+    "sha256": "36d40bec0d169b5216533d6177d872065e941c42036c2f7452feaaee063a89fb",
+    "versionCode": 214
+  }
+}
