@@ -1,0 +1,23 @@
+{
+  "version": "1.27.2",
+  "fecha": "2026-12-17T18:34:14.259Z",
+  "notas": "Sincronización: si el celular pierde la sesión con Supabase, ahora puede volver a entrar con la contraseña sin perder los cambios pendientes. También se corrigió la causa de que la sesión se cerrara.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.27.2.exe",
+    "bytes": 163475608,
+    "sha256": "24b76f86f51d835f15d2163c0ebaf4b8a52e99c87b9a7b3f702cdb44321ce765",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.2/POS-a-medida-Setup-1.27.2.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.2/POS-a-medida-Setup-1.27.2.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.2/POS-a-medida-Setup-1.27.2.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.2/POS-a-medida-Setup-1.27.2.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.27.2.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.2/POS-a-medida-1.27.2.apk",
+    "bytes": 2295549,
+    "sha256": "18a1ba1d7b3269577133af18cf4794beef4f55e00ca264a5c1895c8e920dfc42",
+    "versionCode": 213
+  }
+}
