@@ -1,0 +1,23 @@
+{
+  "version": "1.27.0",
+  "fecha": "2026-12-17T02:23:12.045Z",
+  "notas": "Nuevo: saldo a favor por devolución en ventas por transferencia, botón 'Transfirió otro valor', flechas en su dirección al cobrar y las ventas en espera ya no se mezclan.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.27.0.exe",
+    "bytes": 163484593,
+    "sha256": "b857b5e87cb5a28a55cf0921025825cb6f5bcaafc23695e057f581d0c52fde8d",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.0/POS-a-medida-Setup-1.27.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.0/POS-a-medida-Setup-1.27.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.0/POS-a-medida-Setup-1.27.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.0/POS-a-medida-Setup-1.27.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.27.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.27.0/POS-a-medida-1.27.0.apk",
+    "bytes": 2294749,
+    "sha256": "e823cf4b0962c033ceaaca046e70400fae08e095151454cb55fe73e06de2a9f2",
+    "versionCode": 211
+  }
+}
