@@ -1,0 +1,23 @@
+{
+  "version": "1.26.0",
+  "fecha": "2026-12-17T00:51:33.880Z",
+  "notas": "Nuevo: botón Actualizar en Configuración y la versión instalada a la vista.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.26.0.exe",
+    "bytes": 163482965,
+    "sha256": "52771c544843f6e061361ca915abd17dd54d90f62fa82e29005ad6b161575524",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.26.0/POS-a-medida-Setup-1.26.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.26.0/POS-a-medida-Setup-1.26.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.26.0/POS-a-medida-Setup-1.26.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.26.0/POS-a-medida-Setup-1.26.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.26.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.26.0/POS-a-medida-1.26.0.apk",
+    "bytes": 2289377,
+    "sha256": "8ddb9a8cec4ac87a6194fd0729612630604fd2da9367aa383c8203ae08562562",
+    "versionCode": 210
+  }
+}
