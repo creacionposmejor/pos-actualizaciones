@@ -1,0 +1,23 @@
+{
+  "version": "1.29.3",
+  "fecha": "2026-12-19T19:49:07.866Z",
+  "notas": "Compras: en la lista aparece 📎 entre Proveedor y Factura cuando la compra tiene la foto o PDF de la factura.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.29.3.exe",
+    "bytes": 163542569,
+    "sha256": "f0747704c0ea80ce3c7ca57022f4379db037166a10dd6d84a0f772c13cfcb60c",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.3/POS-a-medida-Setup-1.29.3.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.3/POS-a-medida-Setup-1.29.3.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.3/POS-a-medida-Setup-1.29.3.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.3/POS-a-medida-Setup-1.29.3.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.29.3.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.3/POS-a-medida-1.29.3.apk",
+    "bytes": 2303265,
+    "sha256": "7d64b7cc9a3ca9e8ac94954e73bc7bf224273855398e73ed6884fa004b6dc381",
+    "versionCode": 223
+  }
+}
