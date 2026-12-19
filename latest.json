@@ -1,0 +1,23 @@
+{
+  "version": "1.29.0",
+  "fecha": "2026-12-19T19:02:03.175Z",
+  "notas": "Compras: botón para adjuntar la foto o PDF de la factura a compras registradas a mano (al registrarla o después en la compra guardada), con el mismo recorte y compresión.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.29.0.exe",
+    "bytes": 163493706,
+    "sha256": "21d843b7b66223473c124b28030a1f28904bd7f9272a0a07e81e0aca5d23a9ce",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.0/POS-a-medida-Setup-1.29.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.0/POS-a-medida-Setup-1.29.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.0/POS-a-medida-Setup-1.29.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.0/POS-a-medida-Setup-1.29.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.29.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.0/POS-a-medida-1.29.0.apk",
+    "bytes": 2302397,
+    "sha256": "f8b97f2db01e4159ba160e4662f9415fb5264b7ffd88a58cc05cc8445c278edb",
+    "versionCode": 220
+  }
+}
