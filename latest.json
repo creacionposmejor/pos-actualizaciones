@@ -1,0 +1,23 @@
+{
+  "version": "1.28.0",
+  "fecha": "2026-12-19T16:39:01.705Z",
+  "notas": "Facturas de proveedor: detecta promociones. Combo (Cbo) reparte su precio entre los productos que trae según su costo normal, con el mismo descuento para todos; CMU (pague X lleve Y) entra como un solo producto con todas las unidades. Botón ✕ para quitar líneas en Revisar factura. Recuerda productos y promociones por el código del proveedor.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.28.0.exe",
+    "bytes": 163497423,
+    "sha256": "658921155e286aa224851f613c5d145ad827fefadff9437a7f5448544e417acf",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.0/POS-a-medida-Setup-1.28.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.0/POS-a-medida-Setup-1.28.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.0/POS-a-medida-Setup-1.28.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.0/POS-a-medida-Setup-1.28.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.28.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.0/POS-a-medida-1.28.0.apk",
+    "bytes": 2300829,
+    "sha256": "6e80924c99e0fd88d80dd407e2ac80c767bb4217d9c82c52972bb81a88c0ea56",
+    "versionCode": 216
+  }
+}
