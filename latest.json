@@ -1,0 +1,23 @@
+{
+  "version": "1.28.1",
+  "fecha": "2026-12-19T17:15:16.837Z",
+  "notas": "Facturas: el pague-lleve (CMU) se detecta aunque el precio venga en la línea CMU y el producto en $0 (o al revés).",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.28.1.exe",
+    "bytes": 163485206,
+    "sha256": "404320d66f9eeff5e4571305f52673b6a518085ef6db33e940d9473eee95e914",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.1/POS-a-medida-Setup-1.28.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.1/POS-a-medida-Setup-1.28.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.1/POS-a-medida-Setup-1.28.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.1/POS-a-medida-Setup-1.28.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.28.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.1/POS-a-medida-1.28.1.apk",
+    "bytes": 2301077,
+    "sha256": "8783c8d4b499ddfc32a71278fb8c7bc7ba793a0919bd1b95368c55a2c1bfa983",
+    "versionCode": 217
+  }
+}
