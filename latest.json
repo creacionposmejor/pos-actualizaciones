@@ -1,0 +1,23 @@
+{
+  "version": "1.29.1",
+  "fecha": "2026-12-19T19:29:27.304Z",
+  "notas": "Facturas: cada producto carga su propio IVA e ICUI (la IA lee el % de cada línea; si no viene, usa la ficha del producto). También reconoce totales que ya traen IVA + ICUI.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.29.1.exe",
+    "bytes": 163500886,
+    "sha256": "00fba10135e6c45a368161d5b7f35f1d062cd4306fa5492820bfbef6f06ff8a5",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.1/POS-a-medida-Setup-1.29.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.1/POS-a-medida-Setup-1.29.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.1/POS-a-medida-Setup-1.29.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.1/POS-a-medida-Setup-1.29.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.29.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.1/POS-a-medida-1.29.1.apk",
+    "bytes": 2303141,
+    "sha256": "10e27a4b2eddf1376ae09f15ecb181ee315b12264b307ef453c2da76b13071a3",
+    "versionCode": 221
+  }
+}
