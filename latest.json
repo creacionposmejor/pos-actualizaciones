@@ -1,0 +1,23 @@
+{
+  "version": "1.28.2",
+  "fecha": "2026-12-19T17:52:59.196Z",
+  "notas": "Compras: el botón 'Continuar compra en curso' desaparece apenas se guarda la compra.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.28.2.exe",
+    "bytes": 163528163,
+    "sha256": "1a2b2156023101beaea3d5f34811569b78451ac072cb0927f30c99d2b7c390c4",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.2/POS-a-medida-Setup-1.28.2.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.2/POS-a-medida-Setup-1.28.2.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.2/POS-a-medida-Setup-1.28.2.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.2/POS-a-medida-Setup-1.28.2.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.28.2.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.2/POS-a-medida-1.28.2.apk",
+    "bytes": 2301189,
+    "sha256": "ff62a3dc062bff9b10e3d22733274a003d367db19304c12270f540e608a638e9",
+    "versionCode": 218
+  }
+}
