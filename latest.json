@@ -1,0 +1,23 @@
+{
+  "version": "1.29.2",
+  "fecha": "2026-12-19T19:42:58.907Z",
+  "notas": "Compras: el botón Ver factura ya se ve en la compra guardada (los botones bajan a otra fila si no caben). La variación de costo dice 'sin cambio' cuando la diferencia es de centavos.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.29.2.exe",
+    "bytes": 163491815,
+    "sha256": "e2022b0f3eb62e188ecd129b7b327561ce4bc8dd49cdfb06d8435e9926fe4ec6",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.2/POS-a-medida-Setup-1.29.2.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.2/POS-a-medida-Setup-1.29.2.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.2/POS-a-medida-Setup-1.29.2.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.2/POS-a-medida-Setup-1.29.2.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.29.2.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.29.2/POS-a-medida-1.29.2.apk",
+    "bytes": 2303173,
+    "sha256": "29262b37b4e21b35c4577a34d05d2257eb2b746b14b4d873df5cfb37bf968642",
+    "versionCode": 222
+  }
+}
