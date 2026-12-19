@@ -1,0 +1,23 @@
+{
+  "version": "1.28.3",
+  "fecha": "2026-12-19T18:53:12.678Z",
+  "notas": "Facturas: si los totales de las líneas ya traen el IVA, ya no se suma el IVA otra vez (el costo salía más alto).",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.28.3.exe",
+    "bytes": 163495041,
+    "sha256": "d151c7ec115728b5d02e1ec95d2460a7ca1229c916ffa1bc2593b24125992474",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.3/POS-a-medida-Setup-1.28.3.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.3/POS-a-medida-Setup-1.28.3.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.3/POS-a-medida-Setup-1.28.3.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.3/POS-a-medida-Setup-1.28.3.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.28.3.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.28.3/POS-a-medida-1.28.3.apk",
+    "bytes": 2301677,
+    "sha256": "5f60318397cfe263dbaaa7f4c7a721f9289f2f0d38b0a9bd0fbf8288573fb001",
+    "versionCode": 219
+  }
+}
