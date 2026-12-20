@@ -1,0 +1,23 @@
+{
+  "version": "1.30.1",
+  "fecha": "2026-12-20T02:28:33.321Z",
+  "notas": "Corrige el error 'Country code CO is not supported' al buscar el precio en la web de un producto no registrado.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.30.1.exe",
+    "bytes": 163540810,
+    "sha256": "d1cd3ec83f741cac928264fe7dee3b848a9e3306e461210904f88b1713f7f560",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.1/POS-a-medida-Setup-1.30.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.1/POS-a-medida-Setup-1.30.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.1/POS-a-medida-Setup-1.30.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.1/POS-a-medida-Setup-1.30.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.30.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.1/POS-a-medida-1.30.1.apk",
+    "bytes": 2307865,
+    "sha256": "67e98411c035a9ee780fd7fe7ba446d520e780fbffd8ac9862affe92c6b91f85",
+    "versionCode": 225
+  }
+}
