@@ -1,0 +1,23 @@
+{
+  "version": "1.31.0",
+  "fecha": "2026-12-20T18:01:36.557Z",
+  "notas": "Importar factura: botón para abrir la cámara directo (la foto no queda en la galería). Compras: buscador por proveedor, número de factura o producto. La compra en curso ya no se pierde si la app se cierra.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.31.0.exe",
+    "bytes": 163500091,
+    "sha256": "46a5f581faaa9c4a4faabee84b39e206629242b16fd7fe8c12af6c7e9cba8af5",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.31.0/POS-a-medida-Setup-1.31.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.31.0/POS-a-medida-Setup-1.31.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.31.0/POS-a-medida-Setup-1.31.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.31.0/POS-a-medida-Setup-1.31.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.31.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.31.0/POS-a-medida-1.31.0.apk",
+    "bytes": 2306541,
+    "sha256": "8f3e5de9744c4ec3965743f4e0684540fe3cbf5b979249f08ecfae7efd8d756a",
+    "versionCode": 228
+  }
+}
