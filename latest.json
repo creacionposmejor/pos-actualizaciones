@@ -1,0 +1,23 @@
+{
+  "version": "1.35.0",
+  "fecha": "2026-12-20T23:39:55.330Z",
+  "notas": "Leer facturas: se revisa el total de cada producto contra la cantidad y el valor unitario; si no cuadra se corrige y queda marcado para revisarlo. La IA copia cada columna tal como está impresa e ignora lo escrito a mano.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.35.0.exe",
+    "bytes": 163494500,
+    "sha256": "8ad86e9bfc2f86d5a9188d42b5e6bd91075a506affcd4724f3556b612d4af94f",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.0/POS-a-medida-Setup-1.35.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.0/POS-a-medida-Setup-1.35.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.0/POS-a-medida-Setup-1.35.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.0/POS-a-medida-Setup-1.35.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.35.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.0/POS-a-medida-1.35.0.apk",
+    "bytes": 2311405,
+    "sha256": "fc7815e5f9460e14fc407b2607649ee1fee17069bfa12ffbec9ce625e9057a5c",
+    "versionCode": 232
+  }
+}
