@@ -1,0 +1,23 @@
+{
+  "version": "1.35.1",
+  "fecha": "2026-12-20T23:49:43.162Z",
+  "notas": "Leer facturas: el código de barras se encuentra aunque venga pegado al código interno del proveedor, y si la IA lee mal un dígito se sugiere el producto con el código casi igual.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.35.1.exe",
+    "bytes": 163507838,
+    "sha256": "61bd8880279ad25127680a2f1c547f916b7af5091344deb2b5e95f8315c355d6",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.1/POS-a-medida-Setup-1.35.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.1/POS-a-medida-Setup-1.35.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.1/POS-a-medida-Setup-1.35.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.1/POS-a-medida-Setup-1.35.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.35.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.35.1/POS-a-medida-1.35.1.apk",
+    "bytes": 2312165,
+    "sha256": "9ea70274e8a23d76af33692088bb1eb2d9eae4c75ccebecd100840f1d0491c0d",
+    "versionCode": 233
+  }
+}
