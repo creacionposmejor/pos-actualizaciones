@@ -1,0 +1,23 @@
+{
+  "version": "1.34.0",
+  "fecha": "2026-12-20T23:22:19.197Z",
+  "notas": "Las ventas abiertas (por cobrar o clientes en espera) ya no se pierden si cierra el programa: al volver a abrirlo siguen ahí.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.34.0.exe",
+    "bytes": 163509812,
+    "sha256": "a5e8e51ee3794e6ef8353e94a1e7b74765ce83f779fde53f169f17b2532912ea",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.34.0/POS-a-medida-Setup-1.34.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.34.0/POS-a-medida-Setup-1.34.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.34.0/POS-a-medida-Setup-1.34.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.34.0/POS-a-medida-Setup-1.34.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.34.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.34.0/POS-a-medida-1.34.0.apk",
+    "bytes": 2310309,
+    "sha256": "224be9f4b9c2551c3c48775682285043b73afa8572a2c70cb8d297fb0c902590",
+    "versionCode": 231
+  }
+}
