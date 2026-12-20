@@ -1,0 +1,23 @@
+{
+  "version": "1.30.3",
+  "fecha": "2026-12-20T02:51:32.122Z",
+  "notas": "Se quitó la búsqueda de precio con IA (ya no hace cobros). Al escanear un producto no registrado, el nombre se sigue llenando solo y gratis cuando el código está en Open Food Facts.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.30.3.exe",
+    "bytes": 163493381,
+    "sha256": "081da925ce47ae503c52848849987547828c051fdb1e29c601b203e25b4e31a1",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.3/POS-a-medida-Setup-1.30.3.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.3/POS-a-medida-Setup-1.30.3.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.3/POS-a-medida-Setup-1.30.3.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.3/POS-a-medida-Setup-1.30.3.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.30.3.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.3/POS-a-medida-1.30.3.apk",
+    "bytes": 2303865,
+    "sha256": "1d78b1f7edfc99505f08c4a8e9881c560137bd409928508691d2debdcaf89664",
+    "versionCode": 227
+  }
+}
