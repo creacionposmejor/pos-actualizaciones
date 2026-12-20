@@ -1,0 +1,23 @@
+{
+  "version": "1.30.2",
+  "fecha": "2026-12-20T02:43:03.250Z",
+  "notas": "Búsqueda de precio en la web más rápida (máximo 2 búsquedas, respuesta corta). El mismo código se recuerda por una semana: sale al instante y sin costo. Mientras busca se ven los segundos y puede escribir el precio.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.30.2.exe",
+    "bytes": 163566686,
+    "sha256": "2f3764355dd2e1d28ebe1e528ef1900db792382a013b8e598bcba46f2e3bad85",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.2/POS-a-medida-Setup-1.30.2.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.2/POS-a-medida-Setup-1.30.2.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.2/POS-a-medida-Setup-1.30.2.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.2/POS-a-medida-Setup-1.30.2.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.30.2.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.2/POS-a-medida-1.30.2.apk",
+    "bytes": 2308621,
+    "sha256": "907f125597f6020d94ac1c9d382cff1f02f7be03640362ffd170112ba8a360b2",
+    "versionCode": 226
+  }
+}
