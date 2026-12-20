@@ -1,0 +1,23 @@
+{
+  "version": "1.33.0",
+  "fecha": "2026-12-20T23:13:48.020Z",
+  "notas": "Leer facturas: si la factura trae el código de barras (EAN-13), el producto se busca primero por ese código. Los productos que ya había asignado antes se respetan.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.33.0.exe",
+    "bytes": 163545210,
+    "sha256": "35f6de30eb36ae804bd0ddc6a188629e741b7d70f12d55c910308de986918e99",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.33.0/POS-a-medida-Setup-1.33.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.33.0/POS-a-medida-Setup-1.33.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.33.0/POS-a-medida-Setup-1.33.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.33.0/POS-a-medida-Setup-1.33.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.33.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.33.0/POS-a-medida-1.33.0.apk",
+    "bytes": 2309509,
+    "sha256": "032ef7fdee750c9ed7e5a34aa647942927d2be8f59bd0772dd02975b594d754f",
+    "versionCode": 230
+  }
+}
