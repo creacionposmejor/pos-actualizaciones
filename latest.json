@@ -1,0 +1,23 @@
+{
+  "version": "1.30.0",
+  "fecha": "2026-12-20T02:15:49.602Z",
+  "notas": "Ventas: al escanear un producto que no está registrado, el POS busca su nombre y gramaje (Open Food Facts) y la IA busca el precio de venta en tiendas de Colombia; usted lo revisa antes de registrar. Se activa en Configuración → Leer facturas (usa la misma clave, modelo más barato).",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.30.0.exe",
+    "bytes": 163527261,
+    "sha256": "dbf418c54f2a00a6614c31f1e073b1b643a1cc24f5f0f3f42f4aaa469bfd79f0",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.0/POS-a-medida-Setup-1.30.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.0/POS-a-medida-Setup-1.30.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.0/POS-a-medida-Setup-1.30.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.0/POS-a-medida-Setup-1.30.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.30.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.30.0/POS-a-medida-1.30.0.apk",
+    "bytes": 2307877,
+    "sha256": "93bd943cb0ff87f81b53f2cbdf873b8290e3d7b1d267391d32b4bad04b859842",
+    "versionCode": 224
+  }
+}
