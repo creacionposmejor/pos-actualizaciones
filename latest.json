@@ -1,0 +1,23 @@
+{
+  "version": "1.32.0",
+  "fecha": "2026-12-20T18:54:26.090Z",
+  "notas": "Importar factura: ahora puede tomar varias fotos de una misma factura (reordenarlas, borrar y volver a tomar). La IA lee cada foto y junta los productos en una sola compra; las fotos se guardan unidas en una sola imagen.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.32.0.exe",
+    "bytes": 163507710,
+    "sha256": "fb2c80199c35791514d94f07f2806ec6b41ac648f4e9609c8646d5313be7e28b",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.32.0/POS-a-medida-Setup-1.32.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.32.0/POS-a-medida-Setup-1.32.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.32.0/POS-a-medida-Setup-1.32.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.32.0/POS-a-medida-Setup-1.32.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.32.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.32.0/POS-a-medida-1.32.0.apk",
+    "bytes": 2308817,
+    "sha256": "5869bea1b76b60e6de261400d146b2f06ec0058c2f9f8f37160c1ce263c35b02",
+    "versionCode": 229
+  }
+}
