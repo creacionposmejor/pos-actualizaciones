@@ -1,0 +1,23 @@
+{
+  "version": "1.36.2",
+  "fecha": "2026-12-21T22:28:08.863Z",
+  "notas": "Leer facturas: el IVA que la factura suma aparte ahora va solo a los productos que tienen impuesto (los que no tienen IVA no cargan nada), en todas las facturas. La IA lee también el descuento de cada línea.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.2.exe",
+    "bytes": 163469676,
+    "sha256": "5a209db89670e1a621f029b795b837901603d85404919daa76198b9d95c4127b",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.2/POS-a-medida-Setup-1.36.2.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.2/POS-a-medida-Setup-1.36.2.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.2/POS-a-medida-Setup-1.36.2.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.2/POS-a-medida-Setup-1.36.2.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.2.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.2/POS-a-medida-1.36.2.apk",
+    "bytes": 2322033,
+    "sha256": "dc4e1da1162f20394b7372754922c0d818d1ecc97f2965e433f3e9929e90b3ce",
+    "versionCode": 236
+  }
+}
