@@ -1,0 +1,23 @@
+{
+  "version": "1.36.5",
+  "fecha": "2026-12-21T23:46:22.944Z",
+  "notas": "Leer facturas: el impuesto de cada producto sale solo de su ficha; lo que diga la factura solo avisa si no coincide. Totales por tarifa (IVA 19%, ICUI 20%...) al lado de los de la factura, y se pueden cambiar los impuestos del producto desde la revisión.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.5.exe",
+    "bytes": 163504668,
+    "sha256": "df7494e2aa70c00be13d44a1c0fb9faeae8d364b111b1dc4fbb8abe220e424d0",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.5/POS-a-medida-Setup-1.36.5.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.5/POS-a-medida-Setup-1.36.5.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.5/POS-a-medida-Setup-1.36.5.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.5/POS-a-medida-Setup-1.36.5.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.5.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.5/POS-a-medida-1.36.5.apk",
+    "bytes": 2324705,
+    "sha256": "bd7a47e0eaf47886911982ec9c3840f63e821e9c8b7ccf6c4db7a2132324c3f9",
+    "versionCode": 239
+  }
+}
