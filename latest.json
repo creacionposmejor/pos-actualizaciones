@@ -1,0 +1,23 @@
+{
+  "version": "1.36.1",
+  "fecha": "2026-12-21T21:40:41.553Z",
+  "notas": "Fotos de facturas: el realce blanco y negro ahora deja la letra mucho más negra y el papel blanco, sin cortar los números finos. La IA lee mejor y la foto pesa lo mismo.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.1.exe",
+    "bytes": 163534138,
+    "sha256": "06586943181484ad4e3b58ac817a38bee075ff35bfb098dfb37013278c13c1e9",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.1/POS-a-medida-Setup-1.36.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.1/POS-a-medida-Setup-1.36.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.1/POS-a-medida-Setup-1.36.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.1/POS-a-medida-Setup-1.36.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.1/POS-a-medida-1.36.1.apk",
+    "bytes": 2321753,
+    "sha256": "6dded271f344c59a8812867671a21e7d5c7aa4b74887210cd98e6b743b56d3c0",
+    "versionCode": 235
+  }
+}
