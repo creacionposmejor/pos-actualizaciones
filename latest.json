@@ -1,0 +1,23 @@
+{
+  "version": "1.36.3",
+  "fecha": "2026-12-21T22:51:58.638Z",
+  "notas": "Leer facturas: cada producto carga solo su propio IVA/ICUI (sin estirarlo para completar el total); si no cuadra se avisa la diferencia. 'Equivale a' recordado se corrige solo cuando el costo salta y la descripción (ej. x12un) sí cuadra.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.3.exe",
+    "bytes": 163486900,
+    "sha256": "d9fc4d111330d5c72a480f820a98dd7ec29cc8087281ca232bfc9238d03d85b4",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.3/POS-a-medida-Setup-1.36.3.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.3/POS-a-medida-Setup-1.36.3.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.3/POS-a-medida-Setup-1.36.3.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.3/POS-a-medida-Setup-1.36.3.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.3.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.3/POS-a-medida-1.36.3.apk",
+    "bytes": 2322849,
+    "sha256": "418d971008ff8c6543d7900d63dc347575a9d3ad8b47022f1bc6f6433764360b",
+    "versionCode": 237
+  }
+}
