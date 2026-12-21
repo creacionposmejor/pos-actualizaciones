@@ -1,0 +1,23 @@
+{
+  "version": "1.36.0",
+  "fecha": "2026-12-21T02:11:08.885Z",
+  "notas": "Reportes: nueva pestaña 📈 Patrones (días de la semana, quincenas, festivos, horas y productos de temporada según las fechas que elija). Compras: botón 💲 ¿A quién le compro? que muestra qué proveedor trae cada producto más barato, con aviso en el pedido y al recibir la compra. Configuración > Importar desde Eleventa ahora también recibe el archivo del historial de Eleventa 5.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.0.exe",
+    "bytes": 163509110,
+    "sha256": "ebc831065f79cfa4d62d57613502242af7f68373c4031f6fee08aa49d958a34b",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.0/POS-a-medida-Setup-1.36.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.0/POS-a-medida-Setup-1.36.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.0/POS-a-medida-Setup-1.36.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.0/POS-a-medida-Setup-1.36.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.0/POS-a-medida-1.36.0.apk",
+    "bytes": 2321221,
+    "sha256": "aed47df799ed43f530d885a6696925f3d6796cf24b3e7f95ae5f86ebc9b2c2cf",
+    "versionCode": 234
+  }
+}
