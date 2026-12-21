@@ -1,0 +1,23 @@
+{
+  "version": "1.36.4",
+  "fecha": "2026-12-21T23:10:59.164Z",
+  "notas": "Leer facturas: una línea con total impreso en 0 (producto gratis, ej. pague 4 lleve 5) ya no se cobra; se suma a su línea con precio y el costo se reparte entre todas las unidades.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.4.exe",
+    "bytes": 163526198,
+    "sha256": "c6c0e4877a689074b7fa31afe40d189e2758de258ffd4b54062498e992d86aae",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.4/POS-a-medida-Setup-1.36.4.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.4/POS-a-medida-Setup-1.36.4.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.4/POS-a-medida-Setup-1.36.4.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.4/POS-a-medida-Setup-1.36.4.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.4.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.4/POS-a-medida-1.36.4.apk",
+    "bytes": 2323361,
+    "sha256": "eff045a8b51836accaf5c35c08e4ab0777d0cc4bc508afc52cc586f809a283b6",
+    "versionCode": 238
+  }
+}
