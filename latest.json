@@ -1,0 +1,23 @@
+{
+  "version": "1.39.0",
+  "fecha": "2026-12-22T14:29:42.965Z",
+  "notas": "Reportes → Patrones: ahora muestra qué productos se venden más cada día de la semana y en qué meses y días sale más barato comprar cada producto.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.39.0.exe",
+    "bytes": 163544134,
+    "sha256": "daff6264ac5fa14169942027b34d95e96261938af41a801f5219964b01426ac5",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.0/POS-a-medida-Setup-1.39.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.0/POS-a-medida-Setup-1.39.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.0/POS-a-medida-Setup-1.39.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.0/POS-a-medida-Setup-1.39.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.39.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.0/POS-a-medida-1.39.0.apk",
+    "bytes": 2336105,
+    "sha256": "bcf2fb974b2dc457ac2bece7654a58aeee9b8b5a6947fe71ad8c4bc3be55fee5",
+    "versionCode": 243
+  }
+}
