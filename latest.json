@@ -1,0 +1,23 @@
+{
+  "version": "1.42.1",
+  "fecha": "2026-12-22T23:33:40.712Z",
+  "notas": "Registrar compra con filas delgadas y botón 🎁 en cada línea (pague X lleve Y o unidades de regalo). En la revisión de factura, 🎁 para marcar una línea como regalo. El costo de los productos ahora es promedio ponderado; en las compras se muestra el último costo de compra.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.42.1.exe",
+    "bytes": 165435003,
+    "sha256": "4baab714bd894cbfd1d95dde9b321c4a39a15627b457dba31f6df78b39ca8d19",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.1/POS-a-medida-Setup-1.42.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.1/POS-a-medida-Setup-1.42.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.1/POS-a-medida-Setup-1.42.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.1/POS-a-medida-Setup-1.42.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.42.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.1/POS-a-medida-1.42.1.apk",
+    "bytes": 7834498,
+    "sha256": "91c88a4350bcce85d79748348ccc42649489569fa2b0f124c3f739ee57cc2743",
+    "versionCode": 249
+  }
+}
