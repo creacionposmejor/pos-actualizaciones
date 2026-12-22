@@ -1,0 +1,23 @@
+{
+  "version": "1.40.0",
+  "fecha": "2026-12-22T15:27:58.999Z",
+  "notas": "Nueva sección Domicilios: sus clientes piden desde su página, usted pesa cada producto y cobra el peso real. Precios automáticos en la página, valor del domicilio editable y código QR de la página en la factura.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.40.0.exe",
+    "bytes": 163621704,
+    "sha256": "66a19f40030962defbce7d17b69fc865e87ef356b866467e17125253554e7e17",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.0/POS-a-medida-Setup-1.40.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.0/POS-a-medida-Setup-1.40.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.0/POS-a-medida-Setup-1.40.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.0/POS-a-medida-Setup-1.40.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.40.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.0/POS-a-medida-1.40.0.apk",
+    "bytes": 2386097,
+    "sha256": "41191531b97544531350d81040f4aa1b2b4a1081af8840ab1b2ea923687b3d0a",
+    "versionCode": 245
+  }
+}
