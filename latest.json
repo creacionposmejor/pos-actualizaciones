@@ -1,0 +1,23 @@
+{
+  "version": "1.36.6",
+  "fecha": "2026-12-22T00:23:30.526Z",
+  "notas": "Leer facturas: el producto gratis (pague 4 lleve 5) se reconoce aunque la IA lea mal su valor, y no se cuenta dos veces si la factura también trae la nota de la promoción. Queda avisado y se puede deshacer.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.36.6.exe",
+    "bytes": 163553512,
+    "sha256": "27aa3d60013f8e92e4282649b51616650b9f79a44db46a00b133143df67e87a7",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.6/POS-a-medida-Setup-1.36.6.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.6/POS-a-medida-Setup-1.36.6.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.6/POS-a-medida-Setup-1.36.6.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.6/POS-a-medida-Setup-1.36.6.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.36.6.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.36.6/POS-a-medida-1.36.6.apk",
+    "bytes": 2325805,
+    "sha256": "7c2e1fdd98f07870f4d4a41beefd1eec13a8219f72cf8fc26f7f135d077f72e8",
+    "versionCode": 240
+  }
+}
