@@ -1,0 +1,23 @@
+{
+  "version": "1.40.1",
+  "fecha": "2026-12-22T18:51:57.259Z",
+  "notas": "Dibujos de todos los productos en ventas, productos, domicilios y en la página de pedidos, y encabezado nuevo con el logo de Fruver Mateo. Para que la página cambie: Domicilios, Página de pedidos, guarde el ZIP y súbalo de nuevo a su dominio.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.40.1.exe",
+    "bytes": 165423005,
+    "sha256": "b97d9aff92df8a80cd435d29821a4ecd8e8b2711606b32d2671d0513d832cc09",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.1/POS-a-medida-Setup-1.40.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.1/POS-a-medida-Setup-1.40.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.1/POS-a-medida-Setup-1.40.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.1/POS-a-medida-Setup-1.40.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.40.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.40.1/POS-a-medida-1.40.1.apk",
+    "bytes": 7825266,
+    "sha256": "2b72353d50e8b4bdcbb7d0f52e582abe0ffae3acf71ad03713b6a3f96d8292c6",
+    "versionCode": 246
+  }
+}
