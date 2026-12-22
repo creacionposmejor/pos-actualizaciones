@@ -1,0 +1,23 @@
+{
+  "version": "1.38.0",
+  "fecha": "2026-12-22T14:16:17.160Z",
+  "notas": "Ventas: botón Autoconsumo (lo que se llevan el dueño o los empleados sale del inventario sin cobrarse; pide la clave del administrador y queda en Reportes → Autoconsumo) y botón Imprimir última venta.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.38.0.exe",
+    "bytes": 163545072,
+    "sha256": "00b5290b37bf11d26f791cbd423f9c8ab83dc487ca9110ff8a0fe1d3e1eb12ee",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.38.0/POS-a-medida-Setup-1.38.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.38.0/POS-a-medida-Setup-1.38.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.38.0/POS-a-medida-Setup-1.38.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.38.0/POS-a-medida-Setup-1.38.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.38.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.38.0/POS-a-medida-1.38.0.apk",
+    "bytes": 2329013,
+    "sha256": "e530b9bf6af544c4c88611b88f52e3a7eb24960f0026781844f8b8ad46b22caf",
+    "versionCode": 242
+  }
+}
