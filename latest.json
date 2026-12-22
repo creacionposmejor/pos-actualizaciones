@@ -1,0 +1,23 @@
+{
+  "version": "1.39.1",
+  "fecha": "2026-12-22T14:39:05.992Z",
+  "notas": "Corrige en el PC los botones Imprimir última venta y Autoconsumo, que mostraban el error \"is not a function\".",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.39.1.exe",
+    "bytes": 163527523,
+    "sha256": "fdbc6c2045e5dd5e31f40e31fa5d108b44d8d9bdfd9c5a4a75760caa97bae617",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.1/POS-a-medida-Setup-1.39.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.1/POS-a-medida-Setup-1.39.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.1/POS-a-medida-Setup-1.39.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.1/POS-a-medida-Setup-1.39.1.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.39.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.39.1/POS-a-medida-1.39.1.apk",
+    "bytes": 2336105,
+    "sha256": "589ecfbcac9bee7ae99716e43106cbbc1ddebd7b8a9a1b34734097cd208d88b7",
+    "versionCode": 244
+  }
+}
