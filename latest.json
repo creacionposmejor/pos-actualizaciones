@@ -1,0 +1,23 @@
+{
+  "version": "1.37.0",
+  "fecha": "2026-12-22T13:51:24.720Z",
+  "notas": "Ventas: flecha verde si el precio del producto bajó y roja si subió. De entrada sale en los productos a granel; en Configuración → Flechas de cambio de precio se puede activar también en los productos por unidad.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.37.0.exe",
+    "bytes": 163563599,
+    "sha256": "2784591d3fdcf8b01b2c597213b380b0b878bd6547b4f056f48a2f32412a932e",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.37.0/POS-a-medida-Setup-1.37.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.37.0/POS-a-medida-Setup-1.37.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.37.0/POS-a-medida-Setup-1.37.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.37.0/POS-a-medida-Setup-1.37.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.37.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.37.0/POS-a-medida-1.37.0.apk",
+    "bytes": 2326841,
+    "sha256": "5c954bbc6d9ba71eeb6b5e07369762f36db6fc76527a75465fb48ade55e5c1a5",
+    "versionCode": 241
+  }
+}
