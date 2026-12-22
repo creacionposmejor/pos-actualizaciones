@@ -1,0 +1,23 @@
+{
+  "version": "1.41.0",
+  "fecha": "2026-12-22T21:22:03.298Z",
+  "notas": "Kits con varios sabores: una caja con un solo código puede traer varios productos o sabores, cada uno con su cantidad. Al vender la caja baja el inventario de cada sabor y al comprarla sube el de cada uno.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.41.0.exe",
+    "bytes": 165425996,
+    "sha256": "374c2f9ddd58f84f98c76c0aa419be22726e09b4e8f7baeebfea9e64d1d69422",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.41.0/POS-a-medida-Setup-1.41.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.41.0/POS-a-medida-Setup-1.41.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.41.0/POS-a-medida-Setup-1.41.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.41.0/POS-a-medida-Setup-1.41.0.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.41.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.41.0/POS-a-medida-1.41.0.apk",
+    "bytes": 7830190,
+    "sha256": "32f337f1e51ee05cdb82d72dfc29b153919fe6b2a1a6f30e07662fcd7e3ef0e6",
+    "versionCode": 247
+  }
+}
