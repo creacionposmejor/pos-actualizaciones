@@ -1,0 +1,23 @@
+{
+  "version": "1.42.2",
+  "fecha": "2026-12-23T00:48:34.027Z",
+  "notas": "Menú de la izquierda en amarillo, con la moto en rojo y la bolsa de dinero en verde con el signo en blanco.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.42.2.exe",
+    "bytes": 165451454,
+    "sha256": "2c5c01c56cfdde5285ddb58f71ce1a669d9d7b6c642e3535f5579b93304546da",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.2/POS-a-medida-Setup-1.42.2.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.2/POS-a-medida-Setup-1.42.2.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.2/POS-a-medida-Setup-1.42.2.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.2/POS-a-medida-Setup-1.42.2.exe.parte04"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.42.2.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.42.2/POS-a-medida-1.42.2.apk",
+    "bytes": 7835282,
+    "sha256": "39156e8296bff9f3313bba1fd428d8c1ecbd0855fe1114557d91a1dba8deaf48",
+    "versionCode": 250
+  }
+}
