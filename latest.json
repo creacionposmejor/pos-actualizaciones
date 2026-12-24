@@ -1,0 +1,24 @@
+{
+  "version": "1.44.0",
+  "fecha": "2026-12-24T19:51:25.847Z",
+  "notas": "Reporte nuevo: productos más vendidos por proveedor (Reportes → Más vendidos por proveedor).",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.44.0.exe",
+    "bytes": 173154868,
+    "sha256": "c3954205661f8c80ef48d5cc9db30ca17006038a9488a2ea8a2c8ae4badd8761",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.0/POS-a-medida-Setup-1.44.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.0/POS-a-medida-Setup-1.44.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.0/POS-a-medida-Setup-1.44.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.0/POS-a-medida-Setup-1.44.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.0/POS-a-medida-Setup-1.44.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.44.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.0/POS-a-medida-1.44.0.apk",
+    "bytes": 15502605,
+    "sha256": "334c885e8b577388e54fa7baf0a95f7d5c5f98940fba83054f4bb8714ad3011e",
+    "versionCode": 252
+  }
+}
