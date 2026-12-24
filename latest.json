@@ -1,0 +1,24 @@
+{
+  "version": "1.43.0",
+  "fecha": "2026-12-24T04:45:01.487Z",
+  "notas": "Dibujos realistas de los 1.098 productos en el POS y en la página de pedidos.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.43.0.exe",
+    "bytes": 173155289,
+    "sha256": "4d9ead7168ce4ca533de55e4c1cb74193fad543a4cb66c022e12113597c23b90",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.43.0/POS-a-medida-Setup-1.43.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.43.0/POS-a-medida-Setup-1.43.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.43.0/POS-a-medida-Setup-1.43.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.43.0/POS-a-medida-Setup-1.43.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.43.0/POS-a-medida-Setup-1.43.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.43.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.43.0/POS-a-medida-1.43.0.apk",
+    "bytes": 15500405,
+    "sha256": "3185bd3d1119c6a2bccfee5aacfb0ee792422f65babd4f6bf6ffd5e55376d1e5",
+    "versionCode": 251
+  }
+}
