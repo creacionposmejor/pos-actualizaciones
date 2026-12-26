@@ -1,0 +1,24 @@
+{
+  "version": "1.44.1",
+  "fecha": "2026-12-26T19:25:12.681Z",
+  "notas": "El costo de los productos queda siempre en promedio ponderado al comprar (se quitó la casilla). El último costo se muestra solo como dato en la compra.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.44.1.exe",
+    "bytes": 173122664,
+    "sha256": "1093481d5e0275db2b784094be89d1be51ab09ec5490f943655f24e6f4852a4c",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.1/POS-a-medida-Setup-1.44.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.1/POS-a-medida-Setup-1.44.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.1/POS-a-medida-Setup-1.44.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.1/POS-a-medida-Setup-1.44.1.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.1/POS-a-medida-Setup-1.44.1.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.44.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.44.1/POS-a-medida-1.44.1.apk",
+    "bytes": 15502649,
+    "sha256": "d5b7387023f0165dad918bd46400a875ae9ede10b0547e2652458235e465590f",
+    "versionCode": 253
+  }
+}
