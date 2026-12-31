@@ -1,0 +1,24 @@
+{
+  "version": "1.45.0",
+  "fecha": "2026-12-31T17:30:49.080Z",
+  "notas": "Conecte el correo donde le llegan las facturas electrónicas (Configuración → Facturas electrónicas del correo) y cada una queda sola en Compras, pendiente por revisar. También puede importar a mano el ZIP o XML de la factura, sin foto.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.45.0.exe",
+    "bytes": 173709171,
+    "sha256": "ad22faef5a768b17206d1b05e90b835d265271cd4edd244625b43445f3994277",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.0/POS-a-medida-Setup-1.45.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.0/POS-a-medida-Setup-1.45.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.0/POS-a-medida-Setup-1.45.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.0/POS-a-medida-Setup-1.45.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.0/POS-a-medida-Setup-1.45.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.45.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.0/POS-a-medida-1.45.0.apk",
+    "bytes": 15508765,
+    "sha256": "58be44b32a229241d4eb86322c2a037b5e042ebcbff2e0435e5f80284666cbab",
+    "versionCode": 254
+  }
+}
