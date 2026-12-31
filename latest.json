@@ -1,0 +1,24 @@
+{
+  "version": "1.45.1",
+  "fecha": "2026-12-31T19:28:07.143Z",
+  "notas": "Actualizar sin dejar de vender: al tocar Actualizar, la versión nueva se descarga mientras usted sigue vendiendo. Cuando está lista sale en el centro el botón Reiniciar (o Más tarde, y queda el botón en el menú).",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.45.1.exe",
+    "bytes": 173698798,
+    "sha256": "cb44332664450192ffdcdc40e446960c3a9c4e2048939cfae6284b5998531f47",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.1/POS-a-medida-Setup-1.45.1.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.1/POS-a-medida-Setup-1.45.1.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.1/POS-a-medida-Setup-1.45.1.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.1/POS-a-medida-Setup-1.45.1.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.1/POS-a-medida-Setup-1.45.1.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.45.1.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.45.1/POS-a-medida-1.45.1.apk",
+    "bytes": 15510029,
+    "sha256": "0979db13f445203581b7546c69d1dac600c3c871e89768a278d5b6da8aaf66c2",
+    "versionCode": 255
+  }
+}
