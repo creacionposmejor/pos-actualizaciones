@@ -1,0 +1,24 @@
+{
+  "version": "1.46.0",
+  "fecha": "2026-12-31T21:59:50.571Z",
+  "notas": "Las facturas electrónicas que llegan al correo ahora tienen su propia sección, Facturas del correo. Compras queda como antes. Desde la sección nueva usted decide si manda la factura a Compras o si genera el borrador.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.46.0.exe",
+    "bytes": 173696898,
+    "sha256": "ddb7ece6239209a5fb20b334995909940a6b84e5fbd8bbb9b6a75c557163ae5a",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.46.0/POS-a-medida-Setup-1.46.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.46.0/POS-a-medida-Setup-1.46.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.46.0/POS-a-medida-Setup-1.46.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.46.0/POS-a-medida-Setup-1.46.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.46.0/POS-a-medida-Setup-1.46.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.46.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.46.0/POS-a-medida-1.46.0.apk",
+    "bytes": 15511801,
+    "sha256": "efea207f6355d0e89b0db77be75d55279d141feaad70bed87f272d28d133799d",
+    "versionCode": 256
+  }
+}
