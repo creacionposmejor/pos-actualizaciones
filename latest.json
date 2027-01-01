@@ -1,0 +1,24 @@
+{
+  "version": "1.48.0",
+  "fecha": "2027-01-01T01:55:55.746Z",
+  "notas": "Si está creando un producto y le toca salirse, queda guardado en borrador. En Productos aparece en \"Productos sin terminar\" y con Continuar sigue donde iba, aunque se cierre el programa.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.48.0.exe",
+    "bytes": 173380055,
+    "sha256": "1a9a7ae6de38e5238f418bbcc611cdfebca99a0c17bab7b91159963ee7ff6d89",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.48.0/POS-a-medida-Setup-1.48.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.48.0/POS-a-medida-Setup-1.48.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.48.0/POS-a-medida-Setup-1.48.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.48.0/POS-a-medida-Setup-1.48.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.48.0/POS-a-medida-Setup-1.48.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.48.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.48.0/POS-a-medida-1.48.0.apk",
+    "bytes": 15515213,
+    "sha256": "fef83c672d9ea027a5a8e99c6927fb239019b0cde2e09bea823c15e7923e314d",
+    "versionCode": 258
+  }
+}
