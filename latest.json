@@ -1,0 +1,24 @@
+{
+  "version": "1.49.0",
+  "fecha": "2027-01-01T21:18:41.574Z",
+  "notas": "Nueva sección WhatsApp en el computador: vea y responda los mensajes sin salir del POS. La primera vez se vincula con el código QR desde el celular y la sesión queda guardada. Para que un tendero la use, actívele el permiso en Usuarios.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.49.0.exe",
+    "bytes": 173328536,
+    "sha256": "1744938f2dc6b8f264f9695dfc39b61e1b492404707c85c127caaa5c58ec6fc2",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.49.0/POS-a-medida-Setup-1.49.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.49.0/POS-a-medida-Setup-1.49.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.49.0/POS-a-medida-Setup-1.49.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.49.0/POS-a-medida-Setup-1.49.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.49.0/POS-a-medida-Setup-1.49.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.49.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.49.0/POS-a-medida-1.49.0.apk",
+    "bytes": 15516569,
+    "sha256": "0abc08352309a10170dc5c7de3ecb6c8398aaad0e30bc3c0e580196308b8bf92",
+    "versionCode": 259
+  }
+}
