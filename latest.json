@@ -1,0 +1,24 @@
+{
+  "version": "1.47.0",
+  "fecha": "2027-01-01T00:38:00.159Z",
+  "notas": "Ahora puede conectar más de un correo para recibir facturas electrónicas. En Facturas del correo cada correo sale en su propia pestaña. El correo que ya tenía conectado sigue igual, sin volver a poner la clave.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.47.0.exe",
+    "bytes": 173649005,
+    "sha256": "8d83e4eca94426ea0c3b900273630c770200bffd43c71fe46524abd1c60238c1",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.47.0/POS-a-medida-Setup-1.47.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.47.0/POS-a-medida-Setup-1.47.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.47.0/POS-a-medida-Setup-1.47.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.47.0/POS-a-medida-Setup-1.47.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.47.0/POS-a-medida-Setup-1.47.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.47.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.47.0/POS-a-medida-1.47.0.apk",
+    "bytes": 15512829,
+    "sha256": "780e1f98211523ac57fc37cfd09b09851461e244796f50b92cd94eb94075daaa",
+    "versionCode": 257
+  }
+}
