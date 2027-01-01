@@ -1,0 +1,24 @@
+{
+  "version": "1.51.0",
+  "fecha": "2027-01-01T23:34:19.747Z",
+  "notas": "WhatsApp: ahora puede abrir dos chats a la vez, uno en cada mitad de la pantalla, con el botón Abrir dos chats. La primera vez se escanea un segundo código QR con el mismo celular.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.51.0.exe",
+    "bytes": 173316969,
+    "sha256": "17031ba8ecd97bb037dc2bf3bfa75459fc91c532b7f69014a8231329f9740dae",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.51.0/POS-a-medida-Setup-1.51.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.51.0/POS-a-medida-Setup-1.51.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.51.0/POS-a-medida-Setup-1.51.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.51.0/POS-a-medida-Setup-1.51.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.51.0/POS-a-medida-Setup-1.51.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.51.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.51.0/POS-a-medida-1.51.0.apk",
+    "bytes": 15517613,
+    "sha256": "1c3a50e4467eac8b94b3b60c221387952bec2af1a27876cff609d48968aa3109",
+    "versionCode": 261
+  }
+}
