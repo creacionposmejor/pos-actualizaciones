@@ -1,0 +1,24 @@
+{
+  "version": "1.50.0",
+  "fecha": "2027-01-01T22:08:03.523Z",
+  "notas": "WhatsApp con los colores del POS: fondo crema, botones verdes y sus mensajes en amarillo.",
+  "windows": {
+    "archivo": "POS-a-medida-Setup-1.50.0.exe",
+    "bytes": 173309232,
+    "sha256": "e2100eceb1f481c14f69f52b3e34ab719fd620eb9489742cfe9526d441be454c",
+    "partes": [
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.50.0/POS-a-medida-Setup-1.50.0.exe.parte01",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.50.0/POS-a-medida-Setup-1.50.0.exe.parte02",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.50.0/POS-a-medida-Setup-1.50.0.exe.parte03",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.50.0/POS-a-medida-Setup-1.50.0.exe.parte04",
+      "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.50.0/POS-a-medida-Setup-1.50.0.exe.parte05"
+    ]
+  },
+  "android": {
+    "archivo": "POS-a-medida-1.50.0.apk",
+    "url": "https://raw.githubusercontent.com/creacionposmejor/pos-actualizaciones/main/v1.50.0/POS-a-medida-1.50.0.apk",
+    "bytes": 15516573,
+    "sha256": "dc80a57576dc57930ebc9e385badf5744a4082c739f1cc0125dcaa5477c14f89",
+    "versionCode": 260
+  }
+}
